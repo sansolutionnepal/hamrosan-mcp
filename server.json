@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.hamrosan/erp-mcp",
+  "title": "Hamro SAN: Restaurant & Retail",
+  "description": "Connect AI assistants to your Hamro SAN store for sales, inventory, low-stock, and party credit insights.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/sansolutionnepal/hamrosan-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.hamrosan.com/mcp"
+    }
+  ]
+}
